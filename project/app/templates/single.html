@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="font-family: Arial, sans-serif; background-color: #f5f5f5; padding: 40px;">
+   <h1 style="text-align: center; color: #2c3e50; margin-bottom: 20px;"> WELCOME  {{single_record.name}}</h1>
+<table  border="1" cellpadding="10" cellspacing="0" style="margin: auto; width: 60%; border-collapse: collapse; background-color: #ffffff;">
+    <tr style="background-color: #4a90e2; color: #ffffff;">
+        <th>Name</th>
+        <th>Age</th>
+        <th>Phone</th>
+        <th>Email</th>
+        <th>Course</th>
+        <th>About</th>
+    </tr>
+    <tr style="text-align: center; color: #333333;">
+        <td style="border: 1px solid #ccc;">{{single_record.name}}</td>
+        <td style="border: 1px solid #ccc;">{{single_record.age}}</td>
+        <td style="border: 1px solid #ccc;">{{single_record.phone}}</td>
+        <td style="border: 1px solid #ccc;">{{single_record.email}}</td>
+        <td style="border: 1px solid #ccc;">{{single_record.course}}</td>
+        <td style="border: 1px solid #ccc;">{{single_record.about}}</td>
+    </tr>
+</table>
+
+</body>
+</html>
